@@ -1,0 +1,30 @@
+# Data processing
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+
+# Machine learning
+scikit-learn==1.8.0
+xgboost==3.2.0
+lightgbm==4.6.0
+
+# Explainable AI
+shap==0.52.0
+
+# Model serialization
+joblib==1.5.3
+
+# Data visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.6.0
+
+# Interactive web application
+streamlit==1.56.0
+streamlit-option-menu==0.4.0
+
+# Jupyter notebooks
+ipython==9.12.0
+ipykernel==7.2.0
+ipywidgets==8.1.8
+nbformat==5.10.4
